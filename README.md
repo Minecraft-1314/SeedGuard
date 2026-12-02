@@ -1,4 +1,4 @@
-# SeedGuard-Folia
+# SeedGuard
 
 面向 **Folia 26.3（Minecraft 26.3 / Java 25）** 的全自研防种子破解插件。
 
