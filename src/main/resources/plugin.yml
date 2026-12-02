@@ -1,0 +1,19 @@
+name: SeedGuard
+version: 1.0.0
+main: com.seedguard.SeedGuardPlugin
+api-version: '1.21.4'
+folia-supported: true
+description: Anti seed-cracking suite for Folia 26.3 - structure salt encryption, fake hashed seeds, command firewall, locate decoys and audit logging.
+author: SeedGuard
+permissions:
+  seedguard.admin:
+    description: Allows use of /seedguard administration commands.
+    default: op
+  seedguard.bypass:
+    description: Bypasses SeedGuard command firewall checks (not recommended).
+    default: false
+commands:
+  seedguard:
+    description: SeedGuard 管理与状态面板。
+    usage: /seedguard <gui|status|reload|secret|rotate|toggle|help>
+    aliases: [sg]

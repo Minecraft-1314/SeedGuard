@@ -1,0 +1,20 @@
+# Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 敏感文件：服务器配置里含自动生成的密钥，绝不能提交
+plugins/SeedGuard/
+config.yml
+audit.log
